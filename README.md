@@ -2,9 +2,9 @@
 
 # 👋 Hi, I'm **Hamza Munir**
 
-### **Flutter Developer · Mobile Engineer (2.5+ years)**
+### **Flutter Developer · Mobile Engineer (3+ years)**
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=2500&pause=800&color=0175C2&center=true&vCenter=true&width=640&lines=Flutter+Developer+with+2.5%2B+Years+Experience;9+Apps+on+Google+Play+%26+App+Store;130K%2B+Combined+Downloads;AI+Features+%7C+Stable%2C+Fast+Apps" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=2500&pause=800&color=0175C2&center=true&vCenter=true&width=640&lines=Flutter+Developer+with+3%2B+Years+Experience;9+Apps+on+Google+Play+%26+App+Store;130K%2B+Combined+Downloads;AI+Features+%7C+Stable%2C+Fast+Apps" />
 
 </div>
 
@@ -12,7 +12,7 @@
 
 ## 🎯 **About Me**
 
-Flutter Developer with **2.5+ years of experience** shipping production apps for Android and iOS. I've published **9 apps** on Google Play and the App Store with **130K+ combined downloads**, including a VPN app with **65K+ downloads**.
+Flutter Developer with **3+ years of experience** shipping production apps for Android and iOS. I've published **9 apps** on Google Play and the App Store with **130K+ combined downloads**, including a VPN app with **65K+ downloads**.
 I focus on AI-powered features, app stability, and monetization, built on clean architecture.
 
 💼 **Mid-level Software Engineer at Skyen Solutions** (Saudi Arabia, remote) · Sep 2025 – present
